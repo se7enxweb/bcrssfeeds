@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="bcrssfeeds">
+    <metadata>
+        <name>bcrssfeeds</name>
+        <version>0.1.0</version>
+        <status>approved</status>
+        <copyright>Copyright (C) brookinsconsulting; Copyright (C) 2026 7x</copyright>
+        <license>see the LICENSE file</license>
+        <info_url>https://github.com/se7enxweb/bcrssfeeds</info_url>
+    </metadata>
+</extension>
