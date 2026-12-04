@@ -13,7 +13,7 @@ class bcrssfeedsInfo
     {
         return array(
             'Name' => "<a href='http://github.com/brookinsconsulting/bcrssfeeds'>BC RSS Feeds</a>",
-            'Version' => "0.1.0",
+            'Version' => "0.1.1",
             'Official status' => "Approved",
             'Copyright' => "Copyright (C) 1999 - 2016 <a href='http://brookinsconsulting.com'>Brookins Consulting</a>, 2008 Bertrand Dunogier, 2008 Kristof Coomans and 1999 - 2015 eZ Systems AS",
             'Author' => "Brookins Consulting",

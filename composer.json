@@ -1,6 +1,6 @@
 {
-    "name": "brookinsconsulting/bcrssfeeds",
-    "description": "eZ Publish Legacy extension which provides a template operator and fetch functions that provide additional eZ Publish RSS feed functionality within templates",
+    "name": "se7enxweb/bcrssfeeds",
+    "description": "Adds a template operator and fetch functions that bring extra RSS feed features to Exponential templates.",
     "type": "exponential-extension",
     "keywords": [ "eZ Publish", "rss", "template", "operator", "fetch function" ],
     "homepage": "https://github.com/brookinsconsulting/bcrssfeeds",
